@@ -1,0 +1,447 @@
+[1] Navigating...
+[*] Switching to iframe: https://www.copel.com/paveweb/maisservicos/trocaTitularidade.jsf
+
+============================================================
+  DOM DUMP: STEP 1: CAPTCHA PAGE
+============================================================
+
+  Iframes found: 3
+    [0] src=https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LeGd1IUAAAAAF4ytZhgwTkBKvuN  displayed=True
+    [1] src=(no src)  displayed=False
+    [2] src=https://www.google.com/recaptcha/api2/bframe?hl=pt-BR&v=gTpTIWhbKpxADzTzkcabhXN4  displayed=False
+
+  Inputs found: 6
+    id=                                         name=formSolicitacao                          type=hidden     displayed=False enabled=True placeholder=                     value=formSolicitacao
+    id=j_id1:javax.faces.ViewState:0            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=-9105108469151911871:-57573525
+    id=                                         name=formModalAjuda                           type=hidden     displayed=False enabled=True placeholder=                     value=formModalAjuda
+    id=j_id1:javax.faces.ViewState:1            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=-9105108469151911871:-57573525
+    id=                                         name=formModalAjudaCampo                      type=hidden     displayed=False enabled=True placeholder=                     value=formModalAjudaCampo
+    id=j_id1:javax.faces.ViewState:2            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=-9105108469151911871:-57573525
+
+  Buttons found: 3
+    id=formSolicitacao:j_idt49                  text=Avançar                                  displayed=True
+    id=formModalAjuda:j_idt66                   text=                                         displayed=False
+    id=formModalAjudaCampo:j_idt71              text=                                         displayed=False
+
+  Labels found: 6
+    for=                                         text=PAV - Portal de Atendimento Virtual
+    for=                                         text=VERIFICAÇÃO DE SEGURANÇA
+    for=                                         text=Seja bem-vindo(a)!
+    for=                                         text=Alguns dos nossos serviços necessitam de uma verif
+
+  Selects found: 0
+
+  Radio buttons found: 0
+============================================================
+
+
+>>> Solve captcha + click Avançar, then press ENTER: 
+============================================================
+  DOM DUMP: STEP 2: TERMS PAGE
+============================================================
+
+  Iframes found: 0
+
+  Inputs found: 6
+    id=                                         name=formSolicitacao                          type=hidden     displayed=False enabled=True placeholder=                     value=formSolicitacao
+    id=j_id1:javax.faces.ViewState:0            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=2915984730760781300:2122755212
+    id=                                         name=formModalAjuda                           type=hidden     displayed=False enabled=True placeholder=                     value=formModalAjuda
+    id=j_id1:javax.faces.ViewState:1            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=2915984730760781300:2122755212
+    id=                                         name=formModalAjudaCampo                      type=hidden     displayed=False enabled=True placeholder=                     value=formModalAjudaCampo
+    id=j_id1:javax.faces.ViewState:2            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=2915984730760781300:2122755212
+
+  Buttons found: 4
+    id=formSolicitacao:j_idt39                  text=Avançar                                  displayed=True
+    id=formSolicitacao:j_idt197                 text=                                         displayed=False
+    id=formModalAjuda:j_idt241                  text=                                         displayed=False
+    id=formModalAjudaCampo:j_idt246             text=                                         displayed=False
+
+  Labels found: 4
+    for=                                         text=PAV - Portal de Atendimento Virtual
+    for=                                         text=TROCA DE TITULARIDADE
+Não pode haver débitos venci
+
+  Selects found: 0
+
+  Radio buttons found: 0
+============================================================
+
+
+>>> Click Avançar on terms page, then press ENTER: 
+============================================================
+  DOM DUMP: STEP 3: FORM 1 - INFORMAÇÕES DO SOLICITANTE
+============================================================
+
+  Iframes found: 0
+
+  Inputs found: 13
+    id=                                         name=formSolicitacao                          type=hidden     displayed=False enabled=True placeholder=                     value=formSolicitacao
+    id=formSolicitacao:cpfSolicitante           name=formSolicitacao:cpfSolicitante           type=text       displayed=True enabled=True placeholder=                     value=
+    id=formSolicitacao:nomeValid                name=formSolicitacao:nomeValid                type=text       displayed=True enabled=True placeholder=                     value=
+    id=formSolicitacao:celular                  name=formSolicitacao:celular                  type=text       displayed=True enabled=True placeholder=Celular              value=
+    id=formSolicitacao:telefoneContato          name=formSolicitacao:telefoneContato          type=text       displayed=True enabled=True placeholder=Telefone             value=
+    id=formSolicitacao:email                    name=formSolicitacao:email                    type=text       displayed=True enabled=True placeholder=Email                value=
+    id=formSolicitacao:mesmoCpf:0               name=formSolicitacao:mesmoCpf                 type=radio      displayed=False enabled=True placeholder=                     value=true
+    id=formSolicitacao:mesmoCpf:1               name=formSolicitacao:mesmoCpf                 type=radio      displayed=False enabled=True placeholder=                     value=false
+    id=j_id1:javax.faces.ViewState:0            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=2915984730760781300:2122755212
+    id=                                         name=formModalAjuda                           type=hidden     displayed=False enabled=True placeholder=                     value=formModalAjuda
+    id=j_id1:javax.faces.ViewState:1            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=2915984730760781300:2122755212
+    id=                                         name=formModalAjudaCampo                      type=hidden     displayed=False enabled=True placeholder=                     value=formModalAjudaCampo
+    id=j_id1:javax.faces.ViewState:2            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=2915984730760781300:2122755212
+
+  Buttons found: 5
+    id=formSolicitacao:j_idt71                  text=Voltar                                   displayed=True
+    id=formSolicitacao:j_idt72                  text=Avançar                                  displayed=True
+    id=formSolicitacao:j_idt197                 text=                                         displayed=False
+    id=formModalAjuda:j_idt241                  text=                                         displayed=False
+    id=formModalAjudaCampo:j_idt246             text=                                         displayed=False
+
+  Labels found: 11
+    for=                                         text=PAV - Portal de Atendimento Virtual
+    for=formSolicitacao:cpfSolicitante           text=CPF :*
+    for=formSolicitacao:nomeValid                text=Nome do solicitante:*
+    for=formSolicitacao:celular                  text=Celular para contato:*
+    for=formSolicitacao:telefoneContato          text=Telefone:
+    for=formSolicitacao:email                    text=Email:*
+    for=formSolicitacao:mesmoCpf                 text=O CPF do solicitante é o mesmo para o qual vai ser
+    for=formSolicitacao:mesmoCpf:0               text=Sim
+    for=formSolicitacao:mesmoCpf:1               text=Não
+
+  Selects found: 0
+
+  Radio buttons found: 2
+    id=formSolicitacao:mesmoCpf:0               name=formSolicitacao:mesmoCpf       value=true            checked=False displayed=False
+    id=formSolicitacao:mesmoCpf:1               name=formSolicitacao:mesmoCpf       value=false           checked=False displayed=False
+============================================================
+
+
+>>> Fill form 1 + click Avançar, then press ENTER: 
+============================================================
+  DOM DUMP: STEP 4: FORM 2 - BEFORE SELECTING JURÍDICA
+============================================================
+
+  Iframes found: 0
+
+  Inputs found: 8
+    id=                                         name=formSolicitacao                          type=hidden     displayed=False enabled=True placeholder=                     value=formSolicitacao
+    id=formSolicitacao:tipoPessoa:0             name=formSolicitacao:tipoPessoa               type=radio      displayed=False enabled=True placeholder=                     value=F
+    id=formSolicitacao:tipoPessoa:1             name=formSolicitacao:tipoPessoa               type=radio      displayed=False enabled=True placeholder=                     value=J
+    id=j_id1:javax.faces.ViewState:0            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=2915984730760781300:2122755212
+    id=                                         name=formModalAjuda                           type=hidden     displayed=False enabled=True placeholder=                     value=formModalAjuda
+    id=j_id1:javax.faces.ViewState:1            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=2915984730760781300:2122755212
+    id=                                         name=formModalAjudaCampo                      type=hidden     displayed=False enabled=True placeholder=                     value=formModalAjudaCampo
+    id=j_id1:javax.faces.ViewState:2            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=2915984730760781300:2122755212
+
+  Buttons found: 5
+    id=formSolicitacao:j_idt111                 text=Voltar                                   displayed=True
+    id=formSolicitacao:j_idt112                 text=Avançar                                  displayed=True
+    id=formSolicitacao:j_idt197                 text=                                         displayed=False
+    id=formModalAjuda:j_idt241                  text=                                         displayed=False
+    id=formModalAjudaCampo:j_idt246             text=                                         displayed=False
+
+  Labels found: 6
+    for=                                         text=PAV - Portal de Atendimento Virtual
+    for=formSolicitacao:tipoPessoa               text=Pessoa:*
+    for=formSolicitacao:tipoPessoa:0             text=Física
+    for=formSolicitacao:tipoPessoa:1             text=Jurídica
+
+  Selects found: 0
+
+  Radio buttons found: 2
+    id=formSolicitacao:tipoPessoa:0             name=formSolicitacao:tipoPessoa     value=F               checked=False displayed=False
+    id=formSolicitacao:tipoPessoa:1             name=formSolicitacao:tipoPessoa     value=J               checked=False displayed=False
+============================================================
+
+
+>>> Select 'Jurídica' in the browser, then press ENTER: 
+============================================================
+  DOM DUMP: STEP 4b: FORM 2 - AFTER SELECTING JURÍDICA
+============================================================
+
+  Iframes found: 0
+
+  Inputs found: 15
+    id=                                         name=formSolicitacao                          type=hidden     displayed=False enabled=True placeholder=                     value=formSolicitacao
+    id=formSolicitacao:tipoPessoa:0             name=formSolicitacao:tipoPessoa               type=radio      displayed=False enabled=True placeholder=                     value=F
+    id=formSolicitacao:tipoPessoa:1             name=formSolicitacao:tipoPessoa               type=radio      displayed=False enabled=True placeholder=                     value=J
+    id=formSolicitacao:tipoOrgaoPublico:0       name=formSolicitacao:tipoOrgaoPublico         type=radio      displayed=False enabled=True placeholder=                     value=true
+    id=formSolicitacao:tipoOrgaoPublico:1       name=formSolicitacao:tipoOrgaoPublico         type=radio      displayed=False enabled=True placeholder=                     value=false
+    id=formSolicitacao:cnpjMatriz               name=formSolicitacao:cnpjMatriz               type=text       displayed=True enabled=True placeholder=                     value=
+    id=formSolicitacao:cpnjFilial               name=formSolicitacao:cpnjFilial               type=text       displayed=True enabled=True placeholder=                     value=
+    id=formSolicitacao:tipoInscricao:0          name=formSolicitacao:tipoInscricao            type=radio      displayed=False enabled=True placeholder=                     value=I
+    id=formSolicitacao:tipoInscricao:1          name=formSolicitacao:tipoInscricao            type=radio      displayed=False enabled=True placeholder=                     value=E
+    id=formSolicitacao:ie                       name=formSolicitacao:ie                       type=text       displayed=True enabled=True placeholder=                     value=
+    id=j_id1:javax.faces.ViewState:0            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=2915984730760781300:2122755212
+    id=                                         name=formModalAjuda                           type=hidden     displayed=False enabled=True placeholder=                     value=formModalAjuda
+    id=j_id1:javax.faces.ViewState:1            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=2915984730760781300:2122755212
+    id=                                         name=formModalAjudaCampo                      type=hidden     displayed=False enabled=True placeholder=                     value=formModalAjudaCampo
+    id=j_id1:javax.faces.ViewState:2            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=2915984730760781300:2122755212
+
+  Buttons found: 5
+    id=formSolicitacao:j_idt111                 text=Voltar                                   displayed=True
+    id=formSolicitacao:j_idt112                 text=Avançar                                  displayed=True
+    id=formSolicitacao:j_idt197                 text=                                         displayed=False
+    id=formModalAjuda:j_idt241                  text=                                         displayed=False
+    id=formModalAjudaCampo:j_idt246             text=                                         displayed=False
+
+  Labels found: 16
+    for=                                         text=PAV - Portal de Atendimento Virtual
+    for=formSolicitacao:tipoPessoa               text=Pessoa:*
+    for=formSolicitacao:tipoPessoa:0             text=Física
+    for=formSolicitacao:tipoPessoa:1             text=Jurídica
+    for=formSolicitacao:tipoOrgaoPublico         text=órgão público:*
+    for=formSolicitacao:tipoOrgaoPublico:0       text=Sim
+    for=formSolicitacao:tipoOrgaoPublico:1       text=Não
+    for=formSolicitacao:cnpjMatriz               text=Cnpj Matriz:*
+    for=                                         text=ATENÇÃO
+Para o cadastro do cliente (campo acima) d
+    for=formSolicitacao:cpnjFilial               text=CNPJ da unidade neste endereço:*
+    for=formSolicitacao:tipoInscricao            text=Tipo de inscrição:*
+    for=formSolicitacao:tipoInscricao:0          text=Isento
+    for=formSolicitacao:tipoInscricao:1          text=Estadual
+    for=formSolicitacao:ie                       text=Inscrição Estadual deste endereço:*
+
+  Selects found: 0
+
+  Radio buttons found: 6
+    id=formSolicitacao:tipoPessoa:0             name=formSolicitacao:tipoPessoa     value=F               checked=False displayed=False
+    id=formSolicitacao:tipoPessoa:1             name=formSolicitacao:tipoPessoa     value=J               checked=True displayed=False
+    id=formSolicitacao:tipoOrgaoPublico:0       name=formSolicitacao:tipoOrgaoPublico value=true            checked=False displayed=False
+    id=formSolicitacao:tipoOrgaoPublico:1       name=formSolicitacao:tipoOrgaoPublico value=false           checked=True displayed=False
+    id=formSolicitacao:tipoInscricao:0          name=formSolicitacao:tipoInscricao  value=I               checked=False displayed=False
+    id=formSolicitacao:tipoInscricao:1          name=formSolicitacao:tipoInscricao  value=E               checked=False displayed=False
+============================================================
+
+
+>>> Fill CNPJ fields + select Isento + click Avançar, then press ENTER: 
+============================================================
+  DOM DUMP: STEP 5: BILLS LIST PAGE
+============================================================
+
+  Iframes found: 0
+
+  Inputs found: 8
+    id=                                         name=formSolicitacao                          type=hidden     displayed=False enabled=True placeholder=                     value=formSolicitacao
+    id=formSolicitacao:j_idt128_input           name=formSolicitacao:j_idt128_input           type=checkbox   displayed=False enabled=True placeholder=                     value=on
+    id=formSolicitacao:tableDebitos_active      name=formSolicitacao:tableDebitos_active      type=hidden     displayed=False enabled=True placeholder=                     value=0
+    id=j_id1:javax.faces.ViewState:0            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=2915984730760781300:2122755212
+    id=                                         name=formModalAjuda                           type=hidden     displayed=False enabled=True placeholder=                     value=formModalAjuda
+    id=j_id1:javax.faces.ViewState:1            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=2915984730760781300:2122755212
+    id=                                         name=formModalAjudaCampo                      type=hidden     displayed=False enabled=True placeholder=                     value=formModalAjudaCampo
+    id=j_id1:javax.faces.ViewState:2            name=javax.faces.ViewState                    type=hidden     displayed=False enabled=True placeholder=                     value=2915984730760781300:2122755212
+
+  Buttons found: 4
+    id=formSolicitacao:j_idt188                 text=Voltar                                   displayed=True
+    id=formSolicitacao:j_idt197                 text=                                         displayed=False
+    id=formModalAjuda:j_idt241                  text=                                         displayed=False
+    id=formModalAjudaCampo:j_idt246             text=                                         displayed=False
+
+  Labels found: 3290
+    for=                                         text=PAV - Portal de Atendimento Virtual
+    for=                                         text=Cliente localizado:
+    for=                                         text=ASSOCIACAO USINAS ALEXANDRIA
+    for=                                         text=Exibir/Ocultar:
+    for=                                         text=20263194402643
+    for=                                         text=AB - Em aberto
+    for=                                         text=01/2026
+    for=                                         text=28/02/2026
+    for=                                         text=45
+    for=                                         text=R$ 137,66
+    for=                                         text=20263333461803
+    for=                                         text=AB - Em aberto
+    for=                                         text=02/2026
+    for=                                         text=30/03/2026
+    for=                                         text=15
+    for=                                         text=R$ 147,24
+    for=                                         text=Valor total dos débitos:
+    for=                                         text=R$ 217.398,56
+
+  Selects found: 0
+
+  Radio buttons found: 0
+============================================================
+
+
+============================================================
+  STRUCTURE DUMP: STEP 5: BILLS LIST - STRUCTURE
+============================================================
+
+  Accordion headers (div.ui-accordion-header): 459
+    [0] id=                               class=ui-accordion-header ui-helper-reset ui-s aria-expanded=true  displayed=True text=100***28 - AV LONDRINA, 934 - TRB AP0103 AND01
+    [1] id=                               class=ui-accordion-header ui-helper-reset ui-s aria-expanded=false displayed=True text=100***51 - R PNO ROMEU PARDINI, 161 - AP 1602 A
+    [2] id=                               class=ui-accordion-header ui-helper-reset ui-s aria-expanded=false displayed=True text=100***06 - R NELSON BITTENCOURT PRADO, 1599
+    [3] id=                               class=ui-accordion-header ui-helper-reset ui-s aria-expanded=false displayed=True text=100***38 - R OCLIDES ANTONIO D AGOSTINI, 33 - QD 170 LT 06
+    [4] id=                               class=ui-accordion-header ui-helper-reset ui-s aria-expanded=false displayed=True text=100***10 - R TREZE DE MAIO, 282
+
+  Accordion panels (div.ui-accordion-content): 459
+    [0] id=formSolicitacao:tableDebitos:0:j_idt131 displayed=True style=                                         text=N° da fatura Situação Referência Vencimento Dias em atraso Valor Ações
+202631944
+    [1] id=formSolicitacao:tableDebitos:1:j_idt131 displayed=False style=                                         text=(hidden)
+    [2] id=formSolicitacao:tableDebitos:2:j_idt131 displayed=False style=                                         text=(hidden)
+    [3] id=formSolicitacao:tableDebitos:3:j_idt131 displayed=False style=                                         text=(hidden)
+    [4] id=formSolicitacao:tableDebitos:4:j_idt131 displayed=False style=                                         text=(hidden)
+
+  Visible tables: 2
+    [0] id=formSolicitacao:panelDebitosCliente class=ui-panelgrid ui-widget Wid100 ui-panelgr rows=1009 headers=['N° da fatura', 'Situação', 'Referência', 'Vencimento', 'Dias em atraso', 'Valor', 'Ações']
+         first_row_cells: ['100***28 - AV LONDRINA, 9', '20263194402643', 'AB - Em aberto', '01/2026', '28/02/2026', '45', 'R$ 137,66', '', '20263333461803', 'AB - Em aberto', '02/2026', '30/03/2026', '15', 'R$ 147,24', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+         barcode_el: tag=span id=                               class=ui-column-title                onclick=
+         barcode_el: tag=a id=formSolicitacao:tableDebitos:458:j_idt132:0:j_idt156 class=ui-commandlink ui-widget       onclick=PrimeFaces.ab({s:"formSolicitacao:tableDebitos:458
+    [1] id=                               class=                                         rows=3 headers=['N° da fatura', 'Situação', 'Referência', 'Vencimento', 'Dias em atraso', 'Valor', 'Ações']
+         first_row_cells: ['20263194402643', 'AB - Em aberto', '01/2026', '28/02/2026', '45', 'R$ 137,66', '']
+         barcode_el: tag=span id=                               class=ui-column-title                onclick=
+         barcode_el: tag=a id=formSolicitacao:tableDebitos:0:j_idt132:0:j_idt156 class=ui-commandlink ui-widget       onclick=PrimeFaces.ab({s:"formSolicitacao:tableDebitos:0:j
+
+  Dialogs (div.ui-dialog): 5
+    [0] id=formSolicitacao:modalInfoOrgaoPublico displayed=False
+         close_btns=['formSolicitacao:j_idt197']
+         content_items=[]
+         full_text=(hidden)
+    [1] id=dialogDocumentoPagador         displayed=False
+         close_btns=['']
+         content_items=[]
+         full_text=(hidden)
+    [2] id=j_idt234                       displayed=False
+         close_btns=[]
+         content_items=[]
+         full_text=(hidden)
+    [3] id=formModalAjuda:idModalAjuda    displayed=False
+         close_btns=['', 'formModalAjuda:j_idt241']
+         content_items=[]
+         full_text=(hidden)
+    [4] id=formModalAjudaCampo:idModalAjudaCampo displayed=False
+         close_btns=['', 'formModalAjudaCampo:j_idt246']
+         content_items=[]
+         full_text=(hidden)
+============================================================
+
+
+>>> Expand ONE bill row (click on it), then press ENTER: 
+============================================================
+  STRUCTURE DUMP: STEP 6: EXPANDED BILL
+============================================================
+
+  Accordion headers (div.ui-accordion-header): 459
+    [0] id=                               class=ui-accordion-header ui-helper-reset ui-s aria-expanded=true  displayed=True text=100***28 - AV LONDRINA, 934 - TRB AP0103 AND01
+    [1] id=                               class=ui-accordion-header ui-helper-reset ui-s aria-expanded=true  displayed=True text=100***51 - R PNO ROMEU PARDINI, 161 - AP 1602 A
+    [2] id=                               class=ui-accordion-header ui-helper-reset ui-s aria-expanded=false displayed=True text=100***06 - R NELSON BITTENCOURT PRADO, 1599
+    [3] id=                               class=ui-accordion-header ui-helper-reset ui-s aria-expanded=false displayed=True text=100***38 - R OCLIDES ANTONIO D AGOSTINI, 33 - QD 170 LT 06
+    [4] id=                               class=ui-accordion-header ui-helper-reset ui-s aria-expanded=false displayed=True text=100***10 - R TREZE DE MAIO, 282
+
+  Accordion panels (div.ui-accordion-content): 459
+    [0] id=formSolicitacao:tableDebitos:0:j_idt131 displayed=True style=                                         text=N° da fatura Situação Referência Vencimento Dias em atraso Valor Ações
+202631944
+    [1] id=formSolicitacao:tableDebitos:1:j_idt131 displayed=True style=display: block;                          text=N° da fatura Situação Referência Vencimento Dias em atraso Valor Ações
+202633639
+    [2] id=formSolicitacao:tableDebitos:2:j_idt131 displayed=False style=                                         text=(hidden)
+    [3] id=formSolicitacao:tableDebitos:3:j_idt131 displayed=False style=                                         text=(hidden)
+    [4] id=formSolicitacao:tableDebitos:4:j_idt131 displayed=False style=                                         text=(hidden)
+
+  Visible tables: 3
+    [0] id=formSolicitacao:panelDebitosCliente class=ui-panelgrid ui-widget Wid100 ui-panelgr rows=1009 headers=['N° da fatura', 'Situação', 'Referência', 'Vencimento', 'Dias em atraso', 'Valor', 'Ações', 'N° da fatura', 'Situação', 'Referência', 'Vencimento', 'Dias em atraso', 'Valor', 'Ações']
+         first_row_cells: ['100***28 - AV LONDRINA, 9', '20263194402643', 'AB - Em aberto', '01/2026', '28/02/2026', '45', 'R$ 137,66', '', '20263333461803', 'AB - Em aberto', '02/2026', '30/03/2026', '15', 'R$ 147,24', '', '20263363952793', 'AB - Em aberto', '02/2026', '25/03/2026', '20', 'R$ 120,89', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+         barcode_el: tag=span id=                               class=ui-column-title                onclick=
+         barcode_el: tag=a id=formSolicitacao:tableDebitos:458:j_idt132:0:j_idt156 class=ui-commandlink ui-widget       onclick=PrimeFaces.ab({s:"formSolicitacao:tableDebitos:458
+    [1] id=                               class=                                         rows=3 headers=['N° da fatura', 'Situação', 'Referência', 'Vencimento', 'Dias em atraso', 'Valor', 'Ações']
+         first_row_cells: ['20263194402643', 'AB - Em aberto', '01/2026', '28/02/2026', '45', 'R$ 137,66', '']
+         barcode_el: tag=span id=                               class=ui-column-title                onclick=
+         barcode_el: tag=a id=formSolicitacao:tableDebitos:0:j_idt132:0:j_idt156 class=ui-commandlink ui-widget       onclick=PrimeFaces.ab({s:"formSolicitacao:tableDebitos:0:j
+    [2] id=                               class=                                         rows=2 headers=['N° da fatura', 'Situação', 'Referência', 'Vencimento', 'Dias em atraso', 'Valor', 'Ações']
+         first_row_cells: ['20263363952793', 'AB - Em aberto', '02/2026', '25/03/2026', '20', 'R$ 120,89', '']
+         barcode_el: tag=span id=                               class=ui-column-title                onclick=
+         barcode_el: tag=a id=formSolicitacao:tableDebitos:1:j_idt132:0:j_idt156 class=ui-commandlink ui-widget       onclick=PrimeFaces.ab({s:"formSolicitacao:tableDebitos:1:j
+
+  Dialogs (div.ui-dialog): 5
+    [0] id=formSolicitacao:modalInfoOrgaoPublico displayed=False
+         close_btns=['formSolicitacao:j_idt197']
+         content_items=[]
+         full_text=(hidden)
+    [1] id=dialogDocumentoPagador         displayed=False
+         close_btns=['']
+         content_items=[]
+         full_text=(hidden)
+    [2] id=j_idt234                       displayed=False
+         close_btns=[]
+         content_items=[]
+         full_text=(hidden)
+    [3] id=formModalAjuda:idModalAjuda    displayed=False
+         close_btns=['', 'formModalAjuda:j_idt241']
+         content_items=[]
+         full_text=(hidden)
+    [4] id=formModalAjudaCampo:idModalAjudaCampo displayed=False
+         close_btns=['', 'formModalAjudaCampo:j_idt246']
+         content_items=[]
+         full_text=(hidden)
+============================================================
+
+
+>>> Click the barcode/action button on an invoice, then press ENTER: 
+============================================================
+  STRUCTURE DUMP: STEP 7: BARCODE MODAL
+============================================================
+
+  Accordion headers (div.ui-accordion-header): 459
+    [0] id=                               class=ui-accordion-header ui-helper-reset ui-s aria-expanded=true  displayed=True text=100***28 - AV LONDRINA, 934 - TRB AP0103 AND01
+    [1] id=                               class=ui-accordion-header ui-helper-reset ui-s aria-expanded=true  displayed=True text=100***51 - R PNO ROMEU PARDINI, 161 - AP 1602 A
+    [2] id=                               class=ui-accordion-header ui-helper-reset ui-s aria-expanded=false displayed=True text=100***06 - R NELSON BITTENCOURT PRADO, 1599
+    [3] id=                               class=ui-accordion-header ui-helper-reset ui-s aria-expanded=false displayed=True text=100***38 - R OCLIDES ANTONIO D AGOSTINI, 33 - QD 170 LT 06
+    [4] id=                               class=ui-accordion-header ui-helper-reset ui-s aria-expanded=false displayed=True text=100***10 - R TREZE DE MAIO, 282
+
+  Accordion panels (div.ui-accordion-content): 459
+    [0] id=formSolicitacao:tableDebitos:0:j_idt131 displayed=True style=                                         text=N° da fatura Situação Referência Vencimento Dias em atraso Valor Ações
+202631944
+    [1] id=formSolicitacao:tableDebitos:1:j_idt131 displayed=True style=display: block;                          text=N° da fatura Situação Referência Vencimento Dias em atraso Valor Ações
+202633639
+    [2] id=formSolicitacao:tableDebitos:2:j_idt131 displayed=False style=                                         text=(hidden)
+    [3] id=formSolicitacao:tableDebitos:3:j_idt131 displayed=False style=                                         text=(hidden)
+    [4] id=formSolicitacao:tableDebitos:4:j_idt131 displayed=False style=                                         text=(hidden)
+
+  Visible tables: 3
+    [0] id=formSolicitacao:panelDebitosCliente class=ui-panelgrid ui-widget Wid100 ui-panelgr rows=1009 headers=['N° da fatura', 'Situação', 'Referência', 'Vencimento', 'Dias em atraso', 'Valor', 'Ações', 'N° da fatura', 'Situação', 'Referência', 'Vencimento', 'Dias em atraso', 'Valor', 'Ações']
+         first_row_cells: ['100***28 - AV LONDRINA, 9', '20263194402643', 'AB - Em aberto', '01/2026', '28/02/2026', '45', 'R$ 137,66', '', '20263333461803', 'AB - Em aberto', '02/2026', '30/03/2026', '15', 'R$ 147,24', '', '20263363952793', 'AB - Em aberto', '02/2026', '25/03/2026', '20', 'R$ 120,89', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '', '']
+         barcode_el: tag=span id=                               class=ui-column-title                onclick=
+         barcode_el: tag=a id=formSolicitacao:tableDebitos:458:j_idt132:0:j_idt156 class=ui-commandlink ui-widget       onclick=PrimeFaces.ab({s:"formSolicitacao:tableDebitos:458
+    [1] id=                               class=                                         rows=3 headers=['N° da fatura', 'Situação', 'Referência', 'Vencimento', 'Dias em atraso', 'Valor', 'Ações']
+         first_row_cells: ['20263194402643', 'AB - Em aberto', '01/2026', '28/02/2026', '45', 'R$ 137,66', '']
+         barcode_el: tag=span id=                               class=ui-column-title                onclick=
+         barcode_el: tag=a id=formSolicitacao:tableDebitos:0:j_idt132:0:j_idt156 class=ui-commandlink ui-widget       onclick=PrimeFaces.ab({s:"formSolicitacao:tableDebitos:0:j
+    [2] id=                               class=                                         rows=2 headers=['N° da fatura', 'Situação', 'Referência', 'Vencimento', 'Dias em atraso', 'Valor', 'Ações']
+         first_row_cells: ['20263363952793', 'AB - Em aberto', '02/2026', '25/03/2026', '20', 'R$ 120,89', '']
+         barcode_el: tag=span id=                               class=ui-column-title                onclick=
+         barcode_el: tag=a id=formSolicitacao:tableDebitos:1:j_idt132:0:j_idt156 class=ui-commandlink ui-widget       onclick=PrimeFaces.ab({s:"formSolicitacao:tableDebitos:1:j
+
+  Dialogs (div.ui-dialog): 5
+    [0] id=formSolicitacao:modalInfoOrgaoPublico displayed=False
+         close_btns=['formSolicitacao:j_idt197']
+         content_items=[]
+         full_text=(hidden)
+    [1] id=dialogDocumentoPagador         displayed=True
+         close_btns=['', 'j_idt226', 'j_idt227']
+         content_items=['Documento para pagamento', 'Via do cliente\nUnidade Consumidora:\n100103928\nEndereço:\nAV LONDRINA\nData de Vencimento:\n28/02/2026\nValor:\nR$ 137,66\nDocumento para pagamento impresso pelo site da Copel\nUtilize os serviços Online - http://www.copel.com/AgenciaWeb/\n\nAtendimento Copel - 0800 51 00 116\nVia do estabelecimento\nUnidade Consumidora:\n100103928\nData de Vencimento:\n28/02/2026\nValor:\nR$ 137,66\nLinha Digitável:\n23790.04902 90001.532507 42022.126504 1 13710000013766', 'Via do cliente', 'Unidade Consumidora:', '100103928', 'Endereço:', 'AV LONDRINA', 'Data de Vencimento:', '28/02/2026', 'Valor:', 'R$ 137,66', 'Documento para pagamento impresso pelo site da Copel\nUtilize os serviços Online - http://www.copel.com/AgenciaWeb/\n\nAtendimento Copel - 0800 51 00 116', 'Documento para pagamento impresso pelo site da Copel', 'Utilize os serviços Online -', 'http://www.copel.com/AgenciaWeb/']
+         full_text=Documento para pagamento
+Via do cliente
+Unidade Consumidora:
+100103928
+Endereço:
+AV LONDRINA
+Data de Vencimento:
+28/02/2026
+Valor:
+R$ 137,66
+Documento para pagamento impresso pelo site da Copel
+Utiliz
+    [2] id=j_idt234                       displayed=False
+         close_btns=[]
+         content_items=[]
+         full_text=(hidden)
+    [3] id=formModalAjuda:idModalAjuda    displayed=False
+         close_btns=['', 'formModalAjuda:j_idt241']
+         content_items=[]
+         full_text=(hidden)
+    [4] id=formModalAjudaCampo:idModalAjudaCampo displayed=False
+         close_btns=['', 'formModalAjudaCampo:j_idt246']
+         content_items=[]
+         full_text=(hidden)
+============================================================
+
+
+>>> Press ENTER to close: 
